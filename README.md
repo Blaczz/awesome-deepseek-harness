@@ -451,6 +451,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xuender/dsh-history](https://github.com/xuender/dsh-history) — Recall and re-run the current session's command history with ↑/↓ keys in the DSH Web composer.
 - [xydadada/adhd-one](https://github.com/xydadada/adhd-one) — An unofficial, batteries-included Windows desktop for DeepSeek Harness.
 - [zprolab/WhaleKit](https://github.com/zprolab/WhaleKit) — Superpowers customized for DeepSeek Harness.
+- [zyfgg-666/dsh-whale-live](https://github.com/zyfgg-666/dsh-whale-live) — Danmaku live-stream overlay: agent activity becomes floating comments in 11 styles, hosted by a blue whale reporting DeepSeek balance and per-round token income.
 
 ## Skills
 
