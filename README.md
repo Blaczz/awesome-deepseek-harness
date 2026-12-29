@@ -225,6 +225,7 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [hccccc01333/dsh-report-html](https://github.com/hccccc01333/dsh-report-html) — Generates self-contained interactive HTML reports from Markdown, tables, charts, China province maps, flowcharts, math, and drill-down tables.
 - [yumimanji/dsh-ui-spec](https://github.com/yumimanji/dsh-ui-spec) — Turns UI screenshots into structured, implementation-grade web-frontend specs: deterministic geometry (sharp) plus optional vision-model semantics, merged into one JSON + Markdown spec.
 - [237229953-create/dsh-vision](https://github.com/237229953-create/dsh-vision) — DSH plugin letting text-only models (e.g. DeepSeek-V4) automatically see images via a vision model; official surface-replace, cache-friendly, human transcript untouched.
+- [zyfgg-666/dsh-author-desk](https://github.com/zyfgg-666/dsh-author-desk) — Project author dashboard: GitHub stars/issues/releases, npm downloads, index-submission PR states, selectable charts and a looping contribution snake in one panel.
 
 ## Slides / PPT
 
