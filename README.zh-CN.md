@@ -447,6 +447,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xuender/dsh-history](https://github.com/xuender/dsh-history) —— 在 DSH Web 输入框中用 ↑/↓ 键回想并重新运行当前会话的命令历史。
 - [xydadada/adhd-one](https://github.com/xydadada/adhd-one) —— 面向 DeepSeek Harness 的非官方、固电全套的 Windows 桌面应用。
 - [zprolab/WhaleKit](https://github.com/zprolab/WhaleKit) —— 面向 DeepSeek Harness 定制的 Superpowers。
+- [zyfgg-666/dsh-whale-danmaku](https://github.com/zyfgg-666/dsh-whale-danmaku) — 鲸鱼弹幕直播间：Agent 活动变成 11 种样式飘屏弹幕，蓝鲸主播播报 DeepSeek 余额与每轮 token 收入。
 
 ## Skill
 
