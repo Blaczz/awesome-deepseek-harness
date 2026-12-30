@@ -448,6 +448,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xydadada/adhd-one](https://github.com/xydadada/adhd-one) —— 面向 DeepSeek Harness 的非官方、固电全套的 Windows 桌面应用。
 - [zprolab/WhaleKit](https://github.com/zprolab/WhaleKit) —— 面向 DeepSeek Harness 定制的 Superpowers。
 
+- [zyfgg-666/dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) — 绝区零挽昼皮肤：官方/同人署名壁纸、10 张动态壁纸、自定义壁纸上传、街头风组件与警示带 DIY、互动挂件显示本轮花费与 DeepSeek 余额。
+
 ## Skill
 
 _打包好的任务能力（基于 markdown 的 skill、工具包）。_

@@ -452,6 +452,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xydadada/adhd-one](https://github.com/xydadada/adhd-one) — An unofficial, batteries-included Windows desktop for DeepSeek Harness.
 - [zprolab/WhaleKit](https://github.com/zprolab/WhaleKit) — Superpowers customized for DeepSeek Harness.
 
+- [zyfgg-666/dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) — Zenless Zone Zero Sunbringer skin: official + credited fan wallpapers, 10 dynamic video wallpapers, custom wallpaper upload, street-style components with DIY hazard tape, interactive pendant widget (round cost + DeepSeek balance).
+
 ## Skills
 
 _Packaged task capabilities (markdown-based skills, tool packs)._
