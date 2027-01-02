@@ -452,6 +452,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xydadada/adhd-one](https://github.com/xydadada/adhd-one) — An unofficial, batteries-included Windows desktop for DeepSeek Harness.
 - [zprolab/WhaleKit](https://github.com/zprolab/WhaleKit) — Superpowers customized for DeepSeek Harness.
 
+- [zyfgg-666/dsh-skin-angels-of-delusion](https://github.com/zyfgg-666/dsh-skin-angels-of-delusion) — Zenless Zone Zero Angels of Delusion skin: three selectable component styles (street/vinyl/manga), official + dynamic wallpapers, full-window sticker DIY, pull-cord support board (round cost + DeepSeek balance).
+
 ## Skills
 
 _Packaged task capabilities (markdown-based skills, tool packs)._
